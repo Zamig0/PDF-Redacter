@@ -1,0 +1,4 @@
+PyMuPDF
+regex
+opencv-python-headless
+pikepdf
